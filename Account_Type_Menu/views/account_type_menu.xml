@@ -12,4 +12,11 @@
         </field>
     </record>
 
+    <!-- Accounting > Configuration > Accounting > Account Types (core action, advisers only) -->
+    <menuitem id="menu_action_account_type_form"
+              action="account.action_account_type_form"
+              parent="account.account_account_menu"
+              groups="account.group_account_manager"
+              sequence="9"/>
+
 </odoo>
