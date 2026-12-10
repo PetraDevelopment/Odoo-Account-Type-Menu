@@ -1,0 +1,171 @@
+{
+  "name": "Account Type Menu",
+  "tagline": "Create and edit your own account types from a menu, with the Internal Group Odoo needs.",
+  "banner_title": "Account Type Menu",
+  "banner_subtitle": "Manage account types from Configuration",
+  "edition": "Community",
+  "edition_short": "Community",
+  "icon_fa": "fa-sitemap",
+  "icon_badge_fa": "fa-list",
+  "icon_style": "stack",
+  "hero_overline": "Odoo 14.0 &middot; Community &middot; Accounting",
+  "hero_checks": [
+    "Account Types menu",
+    "Internal Group on the form",
+    "Billing Administrators only",
+    "No Python code"
+  ],
+  "overview_title": "Account types you can actually manage",
+  "overview": [
+    "Odoo 14.0 stores account types (Receivable, Current Assets, Income, ...) as records, and every account in the Chart of Accounts points to one. In Odoo Community there is <strong>no menu</strong> to open them, and the Account Type form does not show the required <em>Internal Group</em> field.",
+    "<strong>Account Type Menu</strong> adds <em>Configuration &rarr; Accounting &rarr; Account Types</em> and shows <em>Internal Group</em> on the form, so an administrator can add a type such as <em>Rental Income</em>, place it in the right group and choose it on accounts."
+  ],
+  "highlights": [
+    {
+      "icon": "fa-bars",
+      "title": "New menu",
+      "text": "Configuration &rarr; Accounting &rarr; Account Types."
+    },
+    {
+      "icon": "fa-sitemap",
+      "title": "Internal Group",
+      "text": "Equity, Asset, Liability, Income, Expense or Off Balance."
+    },
+    {
+      "icon": "fa-lock",
+      "title": "Administrators only",
+      "text": "Menu shown to Billing Administrators."
+    },
+    {
+      "icon": "fa-check",
+      "title": "Standard screens",
+      "text": "Uses Odoo's own Account Types list and form."
+    }
+  ],
+  "flow_title": "How it works",
+  "flow": [
+    {
+      "title": "Open",
+      "text": "Configuration &rarr; Accounting &rarr; Account Types."
+    },
+    {
+      "title": "Create",
+      "text": "Enter a name, a Type and an Internal Group."
+    },
+    {
+      "title": "Use",
+      "text": "Choose the new type on accounts in the Chart of Accounts."
+    }
+  ],
+  "features_title": "What's included",
+  "features_subtitle": "One menu item and one form field. No new models, no Python code.",
+  "features": [
+    {
+      "icon": "fa-bars",
+      "title": "Account Types menu",
+      "text": "Added to the Invoicing / Accounting app.",
+      "bullets": [
+        "Under <em>Configuration &rarr; Accounting</em>",
+        "Opens Odoo's standard Account Types list",
+        "Search, create and edit types from the list"
+      ]
+    },
+    {
+      "icon": "fa-sitemap",
+      "title": "Internal Group field",
+      "text": "Shown on the Account Type form, after <em>Type</em>.",
+      "bullets": [
+        "Equity, Asset, Liability, Income, Expense, Off Balance",
+        "Odoo requires it on every account type",
+        "Odoo uses it to filter accounts by group"
+      ]
+    },
+    {
+      "icon": "fa-lock",
+      "title": "Access",
+      "text": "Follows Odoo's own access rights on account types.",
+      "bullets": [
+        "Menu visible to <em>Billing Administrator</em> (account manager) users",
+        "Other accounting users keep read-only access and see no menu",
+        "No new groups or record rules"
+      ]
+    }
+  ],
+  "compatibility": [
+    [
+      "Odoo version",
+      "14.0"
+    ],
+    [
+      "Technical name",
+      "Account_Type_Menu"
+    ],
+    [
+      "Module version",
+      "14.0.1.0.0"
+    ],
+    [
+      "Author",
+      "Petra Software"
+    ],
+    [
+      "Edition",
+      "Community (tested)"
+    ],
+    [
+      "Depends on",
+      "Accounting (<code>account</code>)"
+    ],
+    [
+      "License",
+      "LGPL-3"
+    ]
+  ],
+  "requirements": [
+    "The user needs the <em>Billing Administrator</em> access level (Invoicing / Accounting) to see the menu and to create or edit account types.",
+    "Odoo 14.0 only. From Odoo 16 the account types are a fixed list in Odoo and cannot be edited, so this module has no 16.0+ version."
+  ],
+  "steps_title": "Get started",
+  "steps": [
+    {
+      "title": "Install",
+      "text": "Install <em>Account Type Menu</em> from Apps."
+    },
+    {
+      "title": "Open",
+      "text": "Go to <em>Configuration &rarr; Accounting &rarr; Account Types</em>."
+    },
+    {
+      "title": "Create",
+      "text": "Click <em>Create</em>, enter the name, Type and Internal Group, and save."
+    },
+    {
+      "title": "Assign",
+      "text": "Open an account in the Chart of Accounts and choose the new type."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Who sees the Account Types menu?",
+      "a": "Users with the <em>Billing Administrator</em> access level. They are also the only users Odoo allows to create, edit or delete account types."
+    },
+    {
+      "q": "Are account types per company?",
+      "a": "No. Account types in Odoo have no company field, so a new type is available to every company in the database."
+    },
+    {
+      "q": "Does it change existing accounts or reports?",
+      "a": "No. It only adds the menu and shows the Internal Group field. Accounts change only when you assign them a type."
+    },
+    {
+      "q": "Is there a version for Odoo 16 or later?",
+      "a": "No. Odoo 16 removed editable account types: the account Type is a fixed list, and the internal group is derived from it."
+    }
+  ],
+  "cta": {
+    "eyebrow": "Questions?",
+    "title": "Questions before you install?",
+    "text": "Write to us and our Odoo team will answer."
+  },
+  "support_note": "Found a problem with this module? Send us your Odoo version and a screenshot."
+}
